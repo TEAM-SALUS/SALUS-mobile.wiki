@@ -1,0 +1,1 @@
+### Sprint planing meeting 20/05/2024
