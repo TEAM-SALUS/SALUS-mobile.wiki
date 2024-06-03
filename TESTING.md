@@ -1,7 +1,0 @@
-### Testing Web
-
-
-***
-
-
-### Testing Mobile
