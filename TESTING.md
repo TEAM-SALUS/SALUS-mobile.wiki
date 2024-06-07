@@ -1,5 +1,5 @@
 ## En esta sección le compartimos los archivos en los que
-## se trabajaron los Casos de Prueba para ambas aplicaciones.
+## se trabajaron los Casos de Prueba para ambas aplicaciones..
 
 **PDF con los Casos de Pruebas:**
 [Salus-CP-2024.pdf](https://github.com/user-attachments/files/15540203/Salus-CP-2024.pdf)
