@@ -23,7 +23,7 @@ En esta ceremonia se realizó:
 
 ### Sprint II Retrospective 18/06/2024
 [Restrospective Sprint 2.pdf](https://github.com/user-attachments/files/15894127/Restrospective.Sprint.2.pdf)
-[PDF_Restrospective_Sprint_II](https://drive.google.com/file/d/1N5bYbXQOknT5VNT74moeYuIpQ3Ss3K3V/view?usp=sharing)
+`https://drive.google.com/file/d/1N5bYbXQOknT5VNT74moeYuIpQ3Ss3K3V/view?usp=sharing`
 
 
 
